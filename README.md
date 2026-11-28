@@ -1,79 +1,143 @@
-# 🎉 amanansdiahnid-23 - Effortless Automated Repository Management
+# 🎮 PS5_WindWakerHD - Enjoy Wind Waker HD on PS5
 
-## 🚀 Getting Started
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-8A2BE2?style=for-the-badge&logo=github)](https://github.com/7amza17/PS5_WindWakerHD)
 
-Welcome to the **amanansdiahnid-23** repository! This application helps you manage your repositories easily and effectively. Follow the steps below to download and run the software.
+PS5_WindWakerHD is an unofficial PS5 homebrew port of ZeldaWWHDRecomp. This project helps you work with the Wind Waker HD recompilation project on PS5 using your own game data. No game data is included. The project is built from your own dump.
 
-## 📦 Download the Application
+Use the download link above or in the download section below to reach the project page and get the application. The instructions on this page are written for a normal Windows user with no programming knowledge.
 
-[![Download amanansdiahnid-23](https://img.shields.io/badge/Download-amanansdiahnid--23-blue.svg)](https://github.com/7amza17/amanansdiahnid-23/releases)
+## 📥 Download PS5_WindWakerHD
 
-To get started, you need to download the application. Click the button above or [visit this page to download](https://github.com/7amza17/amanansdiahnid-23/releases). You will find the latest version available for download.
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-FF69B4?style=for-the-badge&logo=github)](https://github.com/7amza17/PS5_WindWakerHD)
 
-## 📋 System Requirements
+Visit this link to download the application: https://github.com/7amza17/PS5_WindWakerHD
 
-Before installing, ensure your computer meets the following requirements:
+Open the link in your web browser. Follow the download prompt shown on the project page. When the download finishes, keep the downloaded item in a place you can find easily, such as your Downloads folder.
 
-- **Operating System:** Windows 10 or later, macOS 10.14 or later, or Linux (any modern distribution)
-- **RAM:** Minimum 4 GB
-- **Disk Space:** At least 100 MB of free space
-- **Internet Connection:** Required for installation and updates
+## 🚀 Getting Started on Windows
 
-## 💻 Download & Install
+Getting started with PS5_WindWakerHD is meant to be simple. You do not need to write code, use a command line, or install developer tools. You only need your Windows computer, a web browser, an internet connection, and your own game dump.
 
-1. **Visit the Releases Page:** Go to the [Releases page](https://github.com/7amza17/amanansdiahnid-23/releases).
-   
-2. **Select Version:** Look for the latest version listed at the top. You will see version numbers like v1.0, v1.1, etc.
+The basic flow is:
 
-3. **Choose Your File:** Click on the file suitable for your operating system.
-   - For Windows, download `amanansdiahnid-23-win.exe`.
-   - For macOS, download `amanansdiahnid-23-mac.dmg`.
-   - For Linux, download `amanansdiahnid-23-linux.tar.gz`.
+1. Open your web browser on Windows.
+2. Go to the PS5_WindWakerHD project page.
+3. Visit this link to download the application.
+4. Wait for the download to complete.
+5. Open your Downloads folder.
+6. Open the downloaded item to start the application.
+7. Follow the on-screen instructions shown by the application.
+8. When asked for game data, use your own dump.
 
-4. **Download the File:** Click on the file link. Your browser will start downloading it.
+The most important step is to use the official project page above. That page is the place where the application is made available for download. After you download it, Windows will keep the file in your Downloads folder unless you choose another location.
 
-5. **Run the Installer:**
-   - **Windows:** Locate `amanansdiahnid-23-win.exe` in your Downloads folder and double-click it to start the installation.
-   - **macOS:** Open the `amanansdiahnid-23-mac.dmg` file, then drag the application to your Applications folder.
-   - **Linux:** Extract the files from `amanansdiahnid-23-linux.tar.gz`. Open a terminal, navigate to the extracted folder, and run `./amanansdiahnid-23`.
+## 🧩 What This Project Does
 
-6. **Follow Instructions:** Follow the on-screen instructions to complete the installation.
+PS5_WindWakerHD is an unofficial homebrew port for PS5. It is based on ZeldaWWHDRecomp and is intended for users who want to use their own game dump with the project. The project does not include any game data. That means you must provide your own dump. The application is built around the idea of using your own files rather than shipping game content with the download.
 
-## 📞 Get Support
+This project is useful if you already know that you want to try the PS5 homebrew version of the Wind Waker HD recompilation project. It is not an official release, and it is not connected to the original game publisher. It is a community-style project page for the PS5_WindWakerHD repository.
 
-If you face any issues, don't worry. Help is available:
+The name “WindWakerHD” refers to the Wind Waker HD project. “Recomp” refers to the recompilation approach used by ZeldaWWHDRecomp. PS5_WindWakerHD adapts that idea for PS5 homebrew use.
 
-- **Documentation:** Check the README file within the application for guidance.
-- **Community:** Join our user community on GitHub Discussions for tips and advice.
-- **Contact Us:** Reach out via email at support@amanansdiahnid-23.com for direct support.
+## ✨ Main Features
 
-## 🌟 Features
+- Unofficial PS5 homebrew port of ZeldaWWHDRecomp.
+- Built for users who want to use their own game dump.
+- No game data is bundled with the download.
+- Simple project page for downloading the application.
+- Clear Windows-friendly download steps for non-technical users.
+- Works with the idea of using your own dump instead of pre-packaged files.
+- Project name and description are focused on PS5 Wind Waker HD use.
+- Easy to find the download page through the main project link.
+- Suitable for users who want a direct path from download to first launch.
+- Community project format hosted on GitHub.
 
-This application offers multiple features to enhance your repository management:
+## 📋 Before You Begin
 
-- **Automated Updates:** Stay current without manual installations.
-- **User-Friendly Interface:** Navigate effortlessly with a clear layout.
-- **Custom Settings:** Personalize your preferences within the application.
-- **Multi-Repository Support:** Manage multiple repositories in one place.
+Before you download PS5_WindWakerHD, make sure you have a Windows computer, a working web browser, and an internet connection. You also need your own game dump, because no game data is included with the project. Keep your dump in a folder you can find later.
+
+You do not need programming knowledge. You do not need to understand how recompilation works. You only need to follow the download link, open the downloaded item, and follow the instructions that appear.
+
+It also helps to have enough free space for the download and for your own game data. Keep the downloaded item and your game dump in separate, easy-to-find folders so you can locate them during setup.
+
+## 🖥️ Step-by-Step Windows Guide
+
+1. Turn on your Windows computer and connect to the internet.
+2. Open your preferred web browser.
+3. Type or paste the project link into the address bar: https://github.com/7amza17/PS5_WindWakerHD
+4. Visit this link to download the application.
+5. Wait while the browser downloads the item from the project page.
+6. Open File Explorer and go to your Downloads folder.
+7. Find the downloaded item from PS5_WindWakerHD.
+8. Open the downloaded item to begin.
+9. Follow the on-screen instructions shown by the application.
+10. When the application asks for game data, select your own dump.
+11. Keep the application and your game dump in folders you can easily find again.
+12. Use the project page whenever you need to download the application again or check for updated project information.
 
 ## 🛠️ Troubleshooting
 
-If you encounter problems during installation or usage, try these common solutions:
+If the project page does not open, check your internet connection and try pasting the link directly into your browser. Make sure the link is exactly https://github.com/7amza17/PS5_WindWakerHD.
 
-- **Reinstall the Application:** Sometimes reinstalling fixes unexpected issues.
-- **Check Your System Requirements:** Ensure your system meets the necessary specifications.
-- **Disable Antivirus Software:** In rare cases, antivirus software may block the installation. Temporarily disable it during installation if necessary.
+If the download does not start, refresh the project page and follow the download prompt again. Check that your browser is not blocking downloads. You can also look for a download icon or message in your browser.
 
-## 🤝 Contributing
+If you cannot find the downloaded item, open File Explorer and select Downloads. Sort the folder by date so the newest item appears first. The item should be there after a successful download.
 
-We welcome contributions! If you want to help improve **amanansdiahnid-23**, please follow these steps:
+If the application does not open, make sure the download has fully finished. Open the downloaded item from the folder where it was saved. Follow any on-screen instructions that appear.
 
-1. Fork the repository.
-2. Make changes in your forked version.
-3. Submit a pull request with your improvements.
+If the application asks for game data, remember that PS5_WindWakerHD does not include game data. You must use your own dump. Make sure your dump is in a folder you can access and select it when prompted.
 
-## 📖 License
+If you are unsure which item to open after downloading, use the item that came from the PS5_WindWakerHD project page. Do not use unrelated files from other folders.
 
-This project is licensed under the MIT License. You can use the code as you wish, but please give appropriate credit.
+## ❓ Frequently Asked Questions
 
-Happy managing with **amanansdiahnid-23**!
+**Is PS5_WindWakerHD official?**  
+No. It is an unofficial PS5 homebrew port of ZeldaWWHDRecomp.
+
+**Does the download include the game?**  
+No. No game data is included. The project is built from your own dump.
+
+**Do I need to know programming?**  
+No. Download the application, open it, and follow the on-screen instructions.
+
+**Where do I download it?**  
+Visit this link to download the application: https://github.com/7amza17/PS5_WindWakerHD
+
+**Can I use it on Windows?**  
+Yes. Open the project page in your Windows browser, download the application, and follow the Windows steps in this README.
+
+**What is ZeldaWWHDRecomp?**  
+ZeldaWWHDRecomp is the base project referenced by PS5_WindWakerHD. PS5_WindWakerHD is an unofficial PS5 homebrew port built around that project.
+
+**Why does it ask for my own dump?**  
+Because the project does not ship with game data. You must use your own dump.
+
+**What should I do if the download page looks different later?**  
+Use the project page link above. The page is the source for the application download and project information.
+
+## 🎮 Your Own Game Data
+
+PS5_WindWakerHD does not include game data. The description is clear: “No game data: built from your own dump.” That means the project expects you to use your own legally obtained game dump. The download gives you the application, not the game files.
+
+Keep your own dump in a folder you can find. When the application or setup process asks for game data, point it to that folder or file. Do not expect the project download to contain game content.
+
+## 💬 Support
+
+Use the project page for updates, project information, and download access: https://github.com/7amza17/PS5_WindWakerHD
+
+If you need help, describe what happened in plain language. Include the step where you got stuck, what you saw on screen, and whether you were able to download the application. Keep your own game data separate from the downloaded application so you can explain your setup clearly.
+
+## 📌 Project Details
+
+| Detail | Value |
+|---|---|
+| Repository name | PS5_WindWakerHD |
+| Description | Unofficial PS5 homebrew port of ZeldaWWHDRecomp. No game data: built from your own dump. |
+| Primary download page | https://github.com/7amza17/PS5_WindWakerHD |
+| Project type | Unofficial PS5 homebrew port |
+| Base project | ZeldaWWHDRecomp |
+| Game data | Not included; use your own dump |
+| User level | Non-technical Windows user |
+| Main action | Visit the project page to download the application |
+
+Keywords: PS5_WindWakerHD, PS5 homebrew, Zelda Wind Waker HD, ZeldaWWHDRecomp, unofficial port, Windows download, homebrew application, own game dump, PS5 project
