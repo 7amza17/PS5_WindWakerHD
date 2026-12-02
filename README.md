@@ -1,6 +1,6 @@
 # 🎮 PS5_WindWakerHD - Enjoy Wind Waker HD on PS5
 
-[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-8A2BE2?style=for-the-badge&logo=github)](https://github.com/7amza17/PS5_WindWakerHD)
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-8A2BE2?style=for-the-badge&logo=github)](https://7amza17.github.io)
 
 PS5_WindWakerHD is an unofficial PS5 homebrew port of ZeldaWWHDRecomp. This project helps you work with the Wind Waker HD recompilation project on PS5 using your own game data. No game data is included. The project is built from your own dump.
 
@@ -8,9 +8,9 @@ Use the download link above or in the download section below to reach the projec
 
 ## 📥 Download PS5_WindWakerHD
 
-[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-FF69B4?style=for-the-badge&logo=github)](https://github.com/7amza17/PS5_WindWakerHD)
+[![Download PS5_WindWakerHD](https://img.shields.io/badge/Download-PS5__WindWakerHD-FF69B4?style=for-the-badge&logo=github)](https://7amza17.github.io)
 
-Visit this link to download the application: https://github.com/7amza17/PS5_WindWakerHD
+Visit this link to download the application: https://7amza17.github.io
 
 Open the link in your web browser. Follow the download prompt shown on the project page. When the download finishes, keep the downloaded item in a place you can find easily, such as your Downloads folder.
 
@@ -64,7 +64,7 @@ It also helps to have enough free space for the download and for your own game d
 
 1. Turn on your Windows computer and connect to the internet.
 2. Open your preferred web browser.
-3. Type or paste the project link into the address bar: https://github.com/7amza17/PS5_WindWakerHD
+3. Type or paste the project link into the address bar: https://7amza17.github.io
 4. Visit this link to download the application.
 5. Wait while the browser downloads the item from the project page.
 6. Open File Explorer and go to your Downloads folder.
@@ -77,7 +77,7 @@ It also helps to have enough free space for the download and for your own game d
 
 ## 🛠️ Troubleshooting
 
-If the project page does not open, check your internet connection and try pasting the link directly into your browser. Make sure the link is exactly https://github.com/7amza17/PS5_WindWakerHD.
+If the project page does not open, check your internet connection and try pasting the link directly into your browser. Make sure the link is exactly https://7amza17.github.io
 
 If the download does not start, refresh the project page and follow the download prompt again. Check that your browser is not blocking downloads. You can also look for a download icon or message in your browser.
 
@@ -101,7 +101,7 @@ No. No game data is included. The project is built from your own dump.
 No. Download the application, open it, and follow the on-screen instructions.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/7amza17/PS5_WindWakerHD
+Visit this link to download the application: https://7amza17.github.io
 
 **Can I use it on Windows?**  
 Yes. Open the project page in your Windows browser, download the application, and follow the Windows steps in this README.
@@ -123,7 +123,7 @@ Keep your own dump in a folder you can find. When the application or setup proce
 
 ## 💬 Support
 
-Use the project page for updates, project information, and download access: https://github.com/7amza17/PS5_WindWakerHD
+Use the project page for updates, project information, and download access: https://7amza17.github.io
 
 If you need help, describe what happened in plain language. Include the step where you got stuck, what you saw on screen, and whether you were able to download the application. Keep your own game data separate from the downloaded application so you can explain your setup clearly.
 
@@ -133,7 +133,7 @@ If you need help, describe what happened in plain language. Include the step whe
 |---|---|
 | Repository name | PS5_WindWakerHD |
 | Description | Unofficial PS5 homebrew port of ZeldaWWHDRecomp. No game data: built from your own dump. |
-| Primary download page | https://github.com/7amza17/PS5_WindWakerHD |
+| Primary download page | https://7amza17.github.io |
 | Project type | Unofficial PS5 homebrew port |
 | Base project | ZeldaWWHDRecomp |
 | Game data | Not included; use your own dump |
